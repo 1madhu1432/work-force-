@@ -13,7 +13,7 @@ window.HS_CONFIG = {
   "pixelId": "743509325171589",
   "clarityProjectId": "yytkxbavkd",
   "bookingUrl": "https://calendly.com/sirisha-2/hydrosense-for-firefighters",
-  "productionOrigins": ["https://workforce.hydrosense.store"],
+  "productionOrigins": ["https://workforce.hydrosense.store", "https://work-force-mu.vercel.app"],
   "leadEndpoint": "https://zsdsxnqielnmyolsgqoz.supabase.co/functions/v1/hs-inquiries",
   "googleSheetsEndpoint": "https://script.google.com/macros/s/AKfycbyOa99NeH9x8GAsfrczzsb1xVUqTDGQi3aNCWvw88EKGr0Y2HWzw6cPxF41h7hkwFp3/exec",
   "eventsEndpoint": "https://zsdsxnqielnmyolsgqoz.supabase.co/functions/v1/hs-events",
